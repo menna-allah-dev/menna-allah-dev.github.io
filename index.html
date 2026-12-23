@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menna Allah Muhammad Abd Alhamed — Front-End Developer</title>
+  <meta name="description" content="Front-end developer in New Cairo, Egypt, building responsive web interfaces with HTML5, CSS3 and JavaScript. Angular trained at AiTB, working knowledge of React. Looking for a first front-end role.">
+  <meta name="author" content="Menna Allah Muhammad Abd Alhamed">
+  <meta name="theme-color" content="#f7f4ef">
+
+  <!-- Social preview (no image: text only, so nothing here can go stale) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Menna Allah Muhammad Abd Alhamed — Front-End Developer">
+  <meta property="og:description" content="Front-end developer in New Cairo, Egypt. HTML5, CSS3 and JavaScript, Angular trained at AiTB, working knowledge of React.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- One Google font family pair, with a full system fallback if it never loads -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Sets the saved or system theme before first paint, so the page never flashes.
+       Kept inline and tiny on purpose: an external file would block rendering. -->
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
+
+      // Safety net: if script.js never runs (blocked, renamed, offline cache miss),
+      // drop the "js" class so no section is left hidden waiting for a reveal.
+      window.addEventListener('load', function () {
+        window.setTimeout(function () {
+          if (!document.documentElement.dataset.booted) {
+            document.documentElement.classList.remove('js');
+          }
+        }, 1500);
+      });
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">MA</span>
+        <span class="brand-text">
+          <span class="brand-name">Menna Allah</span>
+          <span class="brand-role">Front-End Developer</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true"></span>
+          <span class="theme-toggle-text">Dark</span>
+        </button>
+
+        <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+          <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="nav-toggle-text">Menu</span>
+        </button>
+      </div>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to junior front-end roles</p>
+          <h1 id="hero-title">Menna Allah Muhammad Abd Alhamed</h1>
+          <p class="hero-role">Front-End Developer · New Cairo, Egypt</p>
+          <p class="lead">
+            Front-end developer building responsive web interfaces in HTML5, CSS3 and JavaScript,
+            trained in Angular at AiTB, with a working knowledge of React. Looking for a first
+            front-end role in Cairo.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:menaabdelhamed94@gmail.com">Email me</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/menna-allah-muhammad-8899602a5" target="_blank" rel="noopener noreferrer">
+              LinkedIn<span class="arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+          <ul class="hero-facts">
+            <li><span class="fact-label">Based in</span>New Cairo, Cairo, Egypt</li>
+            <li><span class="fact-label">Core stack</span>HTML5 · CSS3 · JavaScript</li>
+            <li><span class="fact-label">Training</span>Angular at AiTB</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Decorative only: pure CSS, no photo and no stock imagery -->
+          <div class="plate" aria-hidden="true">
+            <span class="plate-shadow"></span>
+            <div class="plate-card">
+              <span class="plate-mono">MA</span>
+              <span class="plate-line">Front-End Developer</span>
+            </div>
+            <span class="plate-badge">HTML · CSS · JS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-kicker">01 — About</p>
+          <h2 id="about-title">Interfaces that hold up on every screen</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p>
+              I build front-end work that stays readable and usable from a phone up to a desktop
+              monitor: semantic HTML, CSS layouts that reflow instead of breaking, and JavaScript
+              that works on the page itself. My projects so far are self-directed, and each one was
+              a reason to learn a specific part of the job — responsive layouts, DOM manipulation,
+              object-oriented JavaScript, cross-browser behaviour.
+            </p>
+            <p>
+              I trained in Angular at AiTB and have a working knowledge of React, so I am comfortable
+              picking up a component-based codebase. Before front-end, I spent six months in technical
+              support at WE (Telecom Egypt): listening to a problem, troubleshooting it in order, and
+              explaining the outcome clearly. That habit carries into how I build and how I review my
+              own work.
+            </p>
+            <p>
+              I am looking for a first front-end role in Cairo on a team where I can take real tickets,
+              ship real interfaces, and grow quickly with review.
+            </p>
+          </div>
+
+          <aside class="about-facts reveal" aria-label="Quick facts">
+            <h3 class="facts-title">Quick facts</h3>
+            <dl class="facts">
+              <div>
+                <dt>Location</dt>
+                <dd>New Cairo, Cairo, Egypt</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Responsive front-end, HTML5 / CSS3 / JavaScript</dd>
+              </div>
+              <div>
+                <dt>Frameworks</dt>
+                <dd>Angular (trained at AiTB), React (working knowledge)</dd>
+              </div>
+              <div>
+                <dt>Education</dt>
+                <dd>BSc Computer Science, Future University in Egypt</dd>
+              </div>
+              <div>
+                <dt>Looking for</dt>
+                <dd>First front-end role, Cairo</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-kicker">02 — Skills</p>
+          <h2 id="skills-title">What I work with</h2>
+        </header>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>Front-end</h3>
+            <ul class="tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Bootstrap</li>
+              <li>Responsive design</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Frameworks &amp; libraries</h3>
+            <ul class="tags">
+              <li>Angular <span class="tag-note">trained at AiTB</span></li>
+              <li>React <span class="tag-note">working knowledge</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Concepts</h3>
+            <ul class="tags">
+              <li>DOM manipulation</li>
+              <li>Object-oriented JavaScript</li>
+              <li>Cross-browser compatibility</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-kicker">03 — Projects</p>
+          <h2 id="projects-title">Selected work</h2>
+          <p class="section-note">
+            Six self-directed builds, grouped into four cards. Each card's artwork is drawn in CSS
+            for now: there are no screenshots or hosted demos yet, and the HTML has a commented slot
+            in every card for both.
+          </p>
+        </header>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="card reveal">
+            <div class="card-media" aria-hidden="true">
+              <div class="viz viz-ice">
+                <span class="scoop scoop-1"></span>
+                <span class="scoop scoop-2"></span>
+                <span class="scoop scoop-3"></span>
+                <span class="cone"></span>
+              </div>
+              <!--
+                SCREENSHOT SLOT — Ice Cream Shop
+                1. Save the image as assets/ice-cream-shop.png (about 1200×750).
+                2. Replace the whole <div class="viz viz-ice"> block above with:
+                     <img src="assets/ice-cream-shop.png" alt="Screenshot of the Ice Cream Shop homepage showing the responsive navigation bar and product sections" width="1200" height="750" loading="lazy">
+                3. Remove aria-hidden="true" from the surrounding <div class="card-media">, because the
+                   image now carries meaning through its alt text. The CSS already frames any image inside it.
+              -->
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">HTML5 · CSS3 · JavaScript</p>
+              <h3 class="card-title">Responsive Ice Cream Shop Website</h3>
+              <p class="card-text">
+                Product site with a responsive navigation bar, product sections and mobile-friendly
+                styling that reflows across desktop, tablet and phone widths.
+              </p>
+              <!-- LIVE DEMO SLOT — Ice Cream Shop
+                   When this is hosted, uncomment and set the URL:
+                   <a class="card-demo" href="https://example.com/ice-cream-shop" target="_blank" rel="noopener noreferrer">Live demo<span class="arrow" aria-hidden="true">&#8599;</span></a>
+              -->
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card reveal">
+            <div class="card-media" aria-hidden="true">
+              <div class="viz viz-layout">
+                <span class="lm lm-top"></span>
+                <span class="lm lm-hero"></span>
+                <span class="lm lm-a"></span>
+                <span class="lm lm-b"></span>
+                <span class="lm lm-c"></span>
+                <span class="lm lm-d"></span>
+              </div>
+              <!--
+                SCREENSHOT SLOT — Personal Portfolio Website
+                Replace the <div class="viz viz-layout"> block above with:
+                  <img src="assets/portfolio.png" alt="Screenshot of the personal portfolio homepage showing the skills, projects and contact layout" width="1200" height="750" loading="lazy">
+                then remove aria-hidden="true" from <div class="card-media">.
+              -->
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">HTML5 · CSS3 · JavaScript</p>
+              <h3 class="card-title">Responsive Personal Portfolio Website</h3>
+              <p class="card-text">
+                Portfolio that presents skills, projects, education and contact details in one layout
+                that adapts to each screen size.
+              </p>
+              <!-- LIVE DEMO SLOT — Personal Portfolio Website
+                   <a class="card-demo" href="https://example.com/portfolio" target="_blank" rel="noopener noreferrer">Live demo<span class="arrow" aria-hidden="true">&#8599;</span></a>
+              -->
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card reveal">
+            <div class="card-media" aria-hidden="true">
+              <div class="viz viz-roman">
+                <span class="roman-numeral">MCMXCIV</span>
+                <span class="roman-equals">= 1994</span>
+              </div>
+              <!--
+                SCREENSHOT SLOT — Roman Numeral Converter
+                Replace the <div class="viz viz-roman"> block above with:
+                  <img src="assets/roman-numeral-converter.png" alt="Screenshot of the Roman numeral converter showing a number entered and its Roman numeral result" width="1200" height="750" loading="lazy">
+                then remove aria-hidden="true" from <div class="card-media">.
+              -->
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">JavaScript · DOM manipulation</p>
+              <h3 class="card-title">Roman Numeral Converter</h3>
+              <p class="card-text">
+                Browser tool that converts numbers to Roman numerals, writing the result to the page
+                through DOM manipulation.
+              </p>
+              <!-- LIVE DEMO SLOT — Roman Numeral Converter
+                   <a class="card-demo" href="https://example.com/roman-numeral-converter" target="_blank" rel="noopener noreferrer">Live demo<span class="arrow" aria-hidden="true">&#8599;</span></a>
+              -->
+            </div>
+          </article>
+
+          <!-- Project 4: three pages in one card -->
+          <article class="card reveal">
+            <div class="card-media" aria-hidden="true">
+              <div class="viz viz-sheets">
+                <span class="sheet"></span>
+                <span class="sheet"></span>
+                <span class="sheet"></span>
+              </div>
+              <!--
+                SCREENSHOT SLOT — Documentation / Survey / Tribute pages
+                One image for all three, or a stack of three side by side. Replace the
+                <div class="viz viz-sheets"> block above with:
+                  <img src="assets/docs-survey-tribute.png" alt="Screenshots of the technical documentation page, the survey form and the tribute page" width="1200" height="750" loading="lazy">
+                then remove aria-hidden="true" from <div class="card-media">.
+              -->
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">HTML5 · CSS3</p>
+              <h3 class="card-title">Technical Documentation Page, Survey Form &amp; Tribute Page</h3>
+              <p class="card-text">
+                Three additional responsive pages: a documentation layout with clear section
+                navigation, a structured survey form, and an informational tribute page built on
+                semantic HTML.
+              </p>
+              <!-- LIVE DEMO SLOT — Documentation / Survey / Tribute pages
+                   <a class="card-demo" href="https://example.com/documentation-page" target="_blank" rel="noopener noreferrer">Live demo<span class="arrow" aria-hidden="true">&#8599;</span></a>
+              -->
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE & EDUCATION ============ -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-kicker">04 — Experience &amp; education</p>
+          <h2 id="experience-title">Where I've worked and studied</h2>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <p class="timeline-date">March 2025 — August 2025</p>
+            <h3 class="timeline-title">Technical Support Specialist</h3>
+            <p class="timeline-org">WE (Telecom Egypt)</p>
+            <ul class="timeline-list">
+              <li>Provided technical support to customers and handled inquiries and service-related issues.</li>
+              <li>Identified customer needs, troubleshot problems and worked toward effective solutions.</li>
+              <li>Followed established procedures and escalated complex cases through the right channels.</li>
+              <li>Worked under pressure as part of a team, applying problem solving and time management.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <p class="timeline-date">2019 — 2023</p>
+            <h3 class="timeline-title">BSc Computer Science</h3>
+            <p class="timeline-org">Future University in Egypt (FUE)</p>
+            <ul class="timeline-list">
+              <li>Graduation project: Smart Bin — grade Excellent.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <p class="timeline-date">Training</p>
+            <h3 class="timeline-title">Courses &amp; tracks</h3>
+            <ul class="timeline-list">
+              <li>Angular Development Training — AiTB</li>
+              <li>Object-Oriented JavaScript — Udacity</li>
+              <li>Responsive Web Design — freeCodeCamp</li>
+              <li>Web Development Challenger Track — Ministry of Communications and Information Technology (MCIT)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-inner reveal">
+          <div>
+            <p class="section-kicker">05 — Contact</p>
+            <h2 id="contact-title">Looking for a junior <span class="nowrap">front-end</span> developer in Cairo?</h2>
+            <p class="contact-lead">
+              I'm looking for my first front-end role. Email is the quickest way to reach me.
+            </p>
+          </div>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a class="contact-link" href="mailto:menaabdelhamed94@gmail.com">menaabdelhamed94@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Phone</span>
+              <a class="contact-link" href="tel:+201093969091">+20 109 396 9091</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a class="contact-link" href="https://www.linkedin.com/in/menna-allah-muhammad-8899602a5" target="_blank" rel="noopener noreferrer">
+                menna-allah-muhammad-8899602a5<span class="arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="contact-actions">
+            <button class="btn btn-primary copy-email" type="button" data-email="menaabdelhamed94@gmail.com">
+              <span class="copy-email-label">Copy email address</span>
+            </button>
+            <a class="btn btn-ghost" href="mailto:menaabdelhamed94@gmail.com">Open mail app</a>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Menna Allah Muhammad Abd Alhamed</p>
+      <p class="footer-note">Hand-built with HTML, CSS and JavaScript. No frameworks.</p>
+      <p><a class="footer-top" href="#top">Back to top<span class="arrow" aria-hidden="true">&#8593;</span></a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
