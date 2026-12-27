@@ -6,7 +6,7 @@ Google font (Inter + JetBrains Mono) that degrades to system fonts if it never l
 ## Files
 
 ```
-index.html    every section, plus commented slots for the two missing screenshots and the Roman numeral demo
+index.html    every section, plus commented slots for the two missing screenshots
 styles.css    all styling, light and dark themes, mobile first
 script.js     theme toggle, mobile menu, scroll reveal, active nav, copy-email button
 assets/       favicon.svg
@@ -30,17 +30,16 @@ subfolder or a custom domain without changes.
 
 ## Add a project screenshot or a live demo later
 
-Each card links out already: the ice cream shop, the documentation, survey and tribute pages, and
-the passenger counter go to their live pages, and the portfolio card goes to its source on GitHub.
-The Roman numeral converter has no published demo yet, so its card keeps a commented demo slot.
-Two cards also keep a commented screenshot slot:
+Each card links out already: the ice cream shop, the documentation, survey and tribute pages, the
+passenger counter and the Roman numeral converter go to their live pages, and the portfolio card
+goes to its source on GitHub. Two cards also keep a commented screenshot slot:
 
 - **Screenshot slot**: save the image in `assets/`, then replace the `<div class="viz viz-…">` block
   with the `<img …>` line given in the comment, and remove `aria-hidden="true"` from the surrounding
   `<div class="card-media">` so the alt text is announced. The CSS already crops any image to the
   card's 16:10 frame.
-- **Live demo slot**: uncomment the `<a class="card-demo" …>` line and set the URL. Only the Roman
-  numeral converter still needs one.
+- **Live demo slot**: uncomment the `<a class="card-demo" …>` line and set the URL. Every card has
+  its link now.
 
 ## Accessibility notes
 
