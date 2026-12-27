@@ -231,9 +231,9 @@
           <p class="section-kicker">03 — Projects</p>
           <h2 id="projects-title">Selected work</h2>
           <p class="section-note">
-            Six self-directed builds, grouped into four cards. Each card's artwork is drawn in CSS
-            for now: there are no screenshots or hosted demos yet, and the HTML has a commented slot
-            in every card for both.
+            Six self-directed builds, grouped into four cards. The ice cream shop is hosted, with a
+            live demo and a screenshot of the real page. The other three are drawn in CSS for now,
+            with a commented slot in every card for a screenshot and a demo.
           </p>
         </header>
 
@@ -241,21 +241,8 @@
 
           <!-- Project 1 -->
           <article class="card reveal">
-            <div class="card-media" aria-hidden="true">
-              <div class="viz viz-ice">
-                <span class="scoop scoop-1"></span>
-                <span class="scoop scoop-2"></span>
-                <span class="scoop scoop-3"></span>
-                <span class="cone"></span>
-              </div>
-              <!--
-                SCREENSHOT SLOT — Ice Cream Shop
-                1. Save the image as assets/ice-cream-shop.png (about 1200×750).
-                2. Replace the whole <div class="viz viz-ice"> block above with:
-                     <img src="assets/ice-cream-shop.png" alt="Screenshot of the Ice Cream Shop homepage showing the responsive navigation bar and product sections" width="1200" height="750" loading="lazy">
-                3. Remove aria-hidden="true" from the surrounding <div class="card-media">, because the
-                   image now carries meaning through its alt text. The CSS already frames any image inside it.
-              -->
+            <div class="card-media">
+              <img src="assets/ice-cream-shop.jpg" alt="Screenshot of the Frozen Scoop ice cream shop homepage, showing the rounded navigation bar and the ICE CREAM hero over a photo of an ice cream cone" width="1200" height="750" loading="lazy">
             </div>
             <div class="card-body">
               <p class="card-kicker">HTML5 · CSS3 · JavaScript</p>
@@ -264,10 +251,7 @@
                 Product site with a responsive navigation bar, product sections and mobile-friendly
                 styling that reflows across desktop, tablet and phone widths.
               </p>
-              <!-- LIVE DEMO SLOT — Ice Cream Shop
-                   When this is hosted, uncomment and set the URL:
-                   <a class="card-demo" href="https://example.com/ice-cream-shop" target="_blank" rel="noopener noreferrer">Live demo<span class="arrow" aria-hidden="true">&#8599;</span></a>
-              -->
+              <a class="card-demo" href="https://menna-allah-dev.github.io/frozen-scoop/" target="_blank" rel="noopener noreferrer">Live demo<span class="arrow" aria-hidden="true">&#8599;</span></a>
             </div>
           </article>
 
